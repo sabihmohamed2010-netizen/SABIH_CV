@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Mohamed Sabih | Étudiant</title>
+    <link rel="stylesheet" href="style_cv.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-root">
+        <!-- Bandeau CV professionnel -->
+        <header class="cv-banner">
+            <div class="cv-banner__inner">
+                <span class="cv-banner__badge">Curriculum Vitae</span>
+                <h2 class="cv-banner__title">CV Professionnel</h2>
+                <div class="cv-banner__actions">
+                    <button type="button" class="btn-pdf" id="btnPdf" title="Enregistrer ou imprimer en PDF">
+                        <span class="btn-pdf__icon"></span>
+                        Télécharger en PDF
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="cv-container">
+            <!-- ========== SIDEBAR ========== -->
+            <aside class="sidebar">
+                <div class="sidebar__content">
+                    <div class="sidebar__profile">
+                        <div class="sidebar__photo-box" data-tooltip="Photo de profil">
+                            <img src="assets/profile-photo.png" alt="Mohamed Sabih" class="sidebar__photo" id="cvPhoto">
+                            <div class="sidebar__photo-fallback" id="photoPlaceholder" style="display: none;">MS</div>
+                        </div>
+                        <h1 class="sidebar__name">Mohamed Sabih</h1>
+                        <p class="sidebar__role">Étudiant</p>
+                    </div>
+                    <div class="sidebar__divider"></div>
+                    <div class="sidebar__section">
+                        <h3 class="sidebar__heading">Contact</h3>
+                        <div class="sidebar__contact">
+                            <div class="contact-row" data-tooltip="Cliquez pour appeler">
+                                <span class="contact-row__label">Téléphone</span>
+                                <a href="tel:+212784013289" class="contact-row__value">+212 784 013 289</a>
+                            </div>
+                            <div class="contact-row" data-tooltip="Cliquez pour envoyer un email">
+                                <span class="contact-row__label">Email</span>
+                                <a href="mailto:sabimohamed2010@gmail.com" class="contact-row__value">sabimohamed2010@gmail.com</a>
+                            </div>
+                            <div class="contact-row" data-tooltip="Adresse postale">
+                                <span class="contact-row__label">Adresse</span>
+                                <span class="contact-row__value">Lot El Yasmine, Villa NR 61, Tasseltante, Marrakech</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar__divider"></div>
+                    <div class="sidebar__section">
+                        <h3 class="sidebar__heading">Compétences</h3>
+                        <ul class="sidebar__skills">
+                            <li class="skill-tag" data-tooltip="Développement de projets et programmation">Programmation & projets informatiques</li>
+                            <li class="skill-tag" data-tooltip="Veille et innovations numériques">Nouvelles technologies</li>
+                            <li class="skill-tag" data-tooltip="Bourse et marchés financiers">Investissement & marchés</li>
+                            <li class="skill-tag" data-tooltip="Autonomie et formation continue">Apprentissage autonome</li>
+                            <li class="skill-tag" data-tooltip="Maîtrise des outils numériques">Outils informatiques & Internet</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- ========== CONTENU PRINCIPAL ========== -->
+            <main class="main">
+                <div class="main__inner">
+                    <section class="card card--about" data-tooltip="Présentation et objectifs">
+                        <div class="card__header">
+                            <span class="card__icon" aria-hidden="true"></span>
+                            <h2 class="card__title">À propos</h2>
+                        </div>
+                        <div class="card__body">
+                            <p class="card__text">
+                                Élève en tronc commun, sérieux et motivé, avec un fort intérêt pour le développement informatique et le domaine de l'investissement en bourse. Curieux et discipliné, je cherche à développer mes compétences techniques et analytiques à travers l'apprentissage continu, les projets personnels et la découverte des nouvelles technologies ainsi que des marchés financiers.
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="card card--experience" data-tooltip="Parcours et réalisations">
+                        <div class="card__header">
+                            <span class="card__icon" aria-hidden="true"></span>
+                            <h2 class="card__title">Expériences</h2>
+                        </div>
+                        <div class="card__body">
+                            <div class="exp-group">
+                                <h3 class="exp-group__title">Étudiant en Tronc Commun – Intérêt Informatique et Investissements</h3>
+                                <ul class="list list--bullets">
+                                    <li>Réalisation de petits projets personnels en programmation pour expérimenter différentes technologies et améliorer mes compétences techniques.</li>
+                                    <li>Exploration des bases de l'informatique, du codage et des nouvelles technologies numériques pour enrichir mes connaissances.</li>
+                                    <li>Suivi d'investissements simulés et analyse de petites données boursières pour comprendre le fonctionnement des marchés financiers.</li>
+                                    <li>Documentation et organisation de mes découvertes et projets pour suivre ma progression et planifier mes prochaines étapes.</li>
+                                    <li>Curiosité, motivation et apprentissage autonome pour continuer à développer mes compétences et découvrir de nouvelles opportunités dans ces domaines.</li>
+                                </ul>
+                            </div>
+                            <div class="exp-group">
+                                <h3 class="exp-group__title">Projets scolaires et personnels</h3>
+                                <ul class="list list--bullets">
+                                    <li>Préparation et organisation de grands projets scolaires, en appliquant les connaissances apprises, en planifiant les étapes et en travaillant de manière structurée pour obtenir de bons résultats.</li>
+                                    <li>Création de CV personnels détaillés et développement d'un petit système informatique pour gérer les absences des élèves à l'école, permettant d'expérimenter la conception et la programmation.</li>
+                                    <li>Documentation complète et suivi régulier des projets réalisés afin d'analyser les résultats, identifier les points à améliorer et planifier les prochaines étapes de manière efficace.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="card card--formation" data-tooltip="Parcours scolaire">
+                        <div class="card__header">
+                            <span class="card__icon" aria-hidden="true"></span>
+                            <h2 class="card__title">Formation</h2>
+                        </div>
+                        <div class="card__body">
+                            <div class="formation-box">
+                                <p class="formation-box__diploma">Primaire – Tronc commun</p>
+                                <p class="formation-box__school">Établissement Wahat Ezzaitoune Atlas, Marrakech</p>
+                                <p class="formation-box__date">Depuis septembre 2016 – En cours</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="card card--achievements" data-tooltip="Points forts et réussites">
+                        <div class="card__header">
+                            <span class="card__icon" aria-hidden="true"></span>
+                            <h2 class="card__title">Réalisations clés</h2>
+                        </div>
+                        <div class="card__body">
+                            <ul class="list list--bullets">
+                                <li>Développement progressif de mes compétences en programmation grâce à des projets personnels variés.</li>
+                                <li>Reconnaissance par mes enseignants pour la qualité et la créativité de mes projets scolaires.</li>
+                                <li>Réalisation d'un petit système pour gérer les absences à l'école, permettant de mettre en pratique mes connaissances.</li>
+                                <li>Création de CV personnels pour mieux structurer et valoriser mes compétences.</li>
+                                <li>Suivi et documentation de mes projets pour analyser mes progrès et planifier mes prochaines étapes.</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="card card--certifications" data-tooltip="Formations et attestations">
+                        <div class="card__header">
+                            <span class="card__icon" aria-hidden="true"></span>
+                            <h2 class="card__title">Certifications</h2>
+                        </div>
+                        <div class="card__body">
+                            <div class="cert-box">
+                                <p class="cert-box__type">Formation / Atelier</p>
+                                <p class="cert-box__detail">Découverte des bonnes pratiques en informatique et organisation de projets – 2025</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script_cv.js"></script>
+</body>
+</html>
